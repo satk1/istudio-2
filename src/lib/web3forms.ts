@@ -1,7 +1,8 @@
 // Web3Forms Configuration
 // Simple, free, and reliable form submission service
+// Get your access key from: https://web3forms.com/
 export const WEB3FORMS_CONFIG = {
-  accessKey: '925684cc-0ec3-4295-9a8f-9df121a86d5b',
+  accessKey: import.meta.env.VITE_WEB3FORMS_KEY || 'YOUR_WEB3FORMS_ACCESS_KEY',
   endpoint: 'https://api.web3forms.com/submit',
 };
 
